@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traveler's Guide</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #171717;
+      background: #fff8fa;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 12px 5%;
+      background: palevioletred;
+      border-radius: 0 0 20px 20px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.15);
+    }
+    .brand { color: white; font-size: 1.15rem; font-weight: bold; text-decoration: none; }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin: 0;
+      padding: 8px 0;
+    }
+    .nav-links a { text-decoration: none; color: #171717; font-weight: 600; }
+    .nav-links a:hover { color: white; }
+    section { scroll-margin-top: 82px; }
+    .hero {
+      min-height: 570px;
+      padding: 70px 7%;
+      background: linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,.45)), url("new4.jpg") center/cover fixed;
+      text-align: center;
+    }
+    .hero h1 {
+      margin: 25px 0 10px;
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      letter-spacing: 5px;
+      text-decoration: underline overline;
+      text-shadow: 4px 5px 6px bisque;
+    }
+    .tagline { font-size: 1.2rem; font-weight: 600; }
+    .packages { max-width: 1000px; margin: 35px auto; text-align: left; }
+    .packages h2 { color: #7d2548; }
+    .packages ul { line-height: 1.9; }
+    .chase { font-style: italic; font-weight: bold; font-size: 1.3rem; }
+    .places { padding: 45px 5%; background: #fff; }
+    .places h2, .contact h2, .about h2, .booking h2 { text-align: center; }
+    .place-grid {
+      display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;
+      max-width: 1250px; margin: 25px auto 0;
+    }
+    .place-card {
+      width: 280px; background: white; padding: 18px; border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,.12);
+    }
+    .place-card img { width: 100%; height: 170px; object-fit: cover; border-radius: 8px; }
+    .about {
+      padding: 65px 8%;
+      background: linear-gradient(rgba(255,255,255,.68), rgba(255,255,255,.68)), url("new6.jpg") center/cover;
+    }
+    .about p { max-width: 950px; margin: 20px auto; font-family: Verdana, Geneva, Tahoma, sans-serif; line-height: 1.8; }
+    .booking {
+      padding: 55px 7%;
+      background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)), url("new2.jpg") center/cover;
+      color: white;
+    }
+    .booking form {
+      max-width: 620px; margin: 25px auto; padding: 25px;
+      background: rgba(255,255,255,.92); color: #171717; border-radius: 12px;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+    .form-row { display: grid; grid-template-columns: 180px 1fr; gap: 12px; align-items: center; margin: 12px 0; }
+    input, select, textarea {
+      width: 100%; padding: 10px; border: 1px solid #aaa; border-radius: 5px; font: inherit;
+    }
+    button, input[type="submit"], input[type="reset"] {
+      width: auto; padding: 10px 20px; border: 0; border-radius: 6px;
+      background: palevioletred; color: white; cursor: pointer; font-weight: bold;
+    }
+    button:hover, input[type="submit"]:hover, input[type="reset"]:hover { background: #b94c78; }
+    .booking-note { text-align: center; font-family: monospace; font-size: 1.15rem; font-weight: bold; }
+    .contact {
+      padding: 55px 7%;
+      text-align: center;
+      background: linear-gradient(rgba(255,255,255,.72), rgba(255,255,255,.72)), url("new5.jpg") center/cover;
+    }
+    .contact form { max-width: 450px; margin: 25px auto; }
+    .contact input, .contact textarea { margin-bottom: 12px; }
+    .contact-details {
+      margin: 30px auto 0; padding: 25px; max-width: 700px;
+      background: #ffe4ec; border-radius: 12px; line-height: 1.7;
+    }
+    footer { text-align: center; padding: 18px; background: palevioletred; color: white; }
+    @media (max-width: 600px) {
+      nav { justify-content: center; }
+      .nav-links { justify-content: center; gap: 15px; }
+      .form-row { grid-template-columns: 1fr; gap: 5px; }
+      .hero { padding: 45px 5%; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="brand" href="#home">Traveler's Guide</a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#booking">For Booking</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>Traveler's Guide</h1>
+      <p class="tagline">... Find your next unforgettable destination ...</p>
+      <div class="packages" id="destinations">
+        <h1>🎯 Destinations...</h1>
+        <h2>1<sup>st</sup> Package: Two-day trip</h2>
+        <ul>
+          <li>Nilaveli Beach</li>
+          <li>Pigeon Island National Park</li>
+          <li>Fort Frederick</li>
+          <li>Thirukoneswaram Kovil</li>
+          <li>Kanniya Hot Springs</li>
+          <li>Trincomalee Harbour</li>
+          <li>Stay at: Uga Beach Hotel</li>
+        </ul>
+        <h2>2<sup>nd</sup> Package: Three-day trip</h2>
+        <ul>
+          <li>Nilaveli Beach</li>
+          <li>Uppuveli Beach</li>
+          <li>Dutch Bay Beach</li>
+          <li>Pigeon Island National Park</li>
+          <li>Marble Beach</li>
+          <li>Seruwila Mangala Raja Maha Vihara</li>
+          <li>Velgam Vehera Buddhist Temple</li>
+          <li>Thirukoneswaram Kovil</li>
+          <li>Stay at: Nilaveli Beach Hotel</li>
+        </ul>
+        <p class="chase">Chase your Dreams .....</p>
+      </div>
+    </section>
+
+    <section class="places">
+      <h2>Featured Places – Details</h2>
+      <div class="place-grid">
+        <article class="place-card">
+          <img src="new8.jpg" alt="Nilaveli Beach">
+          <h3>Nilaveli Beach</h3>
+          <p>A peaceful beach famous for its calm water, snorkeling and beautiful sunrise views.</p>
+        </article>
+        <article class="place-card">
+          <img src="new9.jpg" alt="Pigeon Island National Park">
+          <h3>Pigeon Island National Park</h3>
+          <p>One of Sri Lanka’s best marine parks with coral reefs, reef sharks, and crystal-clear water.</p>
+        </article>
+        <article class="place-card">
+          <img src="new10.jpg" alt="Fort Frederick">
+          <h3>Fort Frederick</h3>
+          <p>A historic fort built by the Portuguese, offering scenic views and cultural heritage.</p>
+        </article>
+        <article class="place-card">
+          <img src="new14.jpg" alt="Thirukoneswaram Kovil">
+          <h3>Thirukoneswaram Kovil</h3>
+          <p>An ancient Hindu temple known for its cliff-top ocean views and spiritual atmosphere.</p>
+        </article>
+        <article class="place-card">
+          <img src="new12.jpg" alt="Kanniya Hot Springs">
+          <h3>Kanniya Hot Springs</h3>
+          <p>A set of natural warm wells believed to have ancient healing properties.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About Us</h2>
+      <p><b>Welcome to Traveler’s Guide ...</b><br><br>
+        Your trusted companion for unforgettable journeys! Our team of experienced travel guiders is passionate about exploring new destinations and sharing insider tips to make your adventures smoother and more exciting.
+        <br><br>
+        From comfortable stays and reliable transport to local dining and hidden gems, we provide all the facilities you need for a safe, enjoyable, and well-planned trip. Whether you’re seeking mountain peace, beach sunsets, or city lights — we’ll guide you every step of the way.
+        <br><br>Let’s travel, explore, and discover together!
+      </p>
+    </section>
+
+    <section class="booking" id="booking">
+      <h2><i>Book Your Adventure Now!</i></h2>
+      <form onsubmit="alert('Thank you! Your booking details have been submitted in this demo.'); return false;">
+        <div class="form-row"><label for="fname">Full Name:</label><input id="fname" type="text" name="fname" placeholder="John Stevan" required></div>
+        <div class="form-row"><label for="address">Address:</label><input id="address" type="text" name="Address" placeholder="77/A Wellampitiya Colombo" required></div>
+        <div class="form-row"><label for="phone">Contact Number:</label><input id="phone" type="tel" name="Contact Number" placeholder="0**-*******" required></div>
+        <div class="form-row"><label for="email">E-mail:</label><input id="email" type="email" name="E-mail" placeholder="00000@gmail.com" required></div>
+        <div class="form-row"><label for="members">Number of members:</label><input id="members" type="number" name="no of members" min="1" required></div>
+        <div class="form-row"><label for="package">Package Type:</label>
+          <select id="package" name="Package"><option value="Two-day trip">Two-day trip</option><option value="Three-day trip">Three-day trip</option></select>
+        </div>
+        <div style="text-align:center; margin-top:20px;">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </div>
+      </form>
+      <p class="booking-note">"We ensure that we will contact you within 6 hours".</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact Us</h2>
+      <p>We’d love to hear from you! Fill in the details below.</p>
+      <form onsubmit="alert('Thank you for contacting Traveler’s Guide! This demo form does not send a message.'); return false;">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <div class="contact-details">
+        <p><strong>📍 Address:</strong> No. 25, Morawewa Road, Trincomalee</p>
+        <p><strong>📞 Phone:</strong> +94 76 123 4567</p>
+        <p><strong>📧 Email:</strong> travelersguide@gmail.com</p>
+        <p><strong>⏰ Working Hours:</strong> 8.00 AM – 6.00 PM (Mon–Sat)</p>
+      </div>
+    </section>
+  </main>
+  <footer>© Traveler's Guide</footer>
+</body>
+</html>
